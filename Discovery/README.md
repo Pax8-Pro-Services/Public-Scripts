@@ -104,7 +104,7 @@ The tool creates the following directory for discovery results:
 
 The output format depends on the version used.
 
-| Version | Output Format |
+| **Version** | **Output Format** |
 |---|---|
 | Advanced | Excel (.xlsx) |
 | Offline | CSV (.csv) |
@@ -207,7 +207,7 @@ When reporting an issue, include:
 Do not include passwords, credentials, or other sensitive authentication information.
 
 
-*********** OLO VERSION BELOW ************
+## *********** OLO VERSION BELOW ************
 
 
 ## Welcome to the Pax8 Pro Services File Share Discovery Tool
