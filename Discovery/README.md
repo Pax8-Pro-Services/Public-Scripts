@@ -173,6 +173,30 @@ If the Advanced version encounters errors:
 
 If the issue persists, use the Offline version.
 
+### PowerShell Reports That the Script Is Not Digitally Signed
+
+If PowerShell displays an error such as `PSSecurityException`, `UnauthorizedAccess`, or **"is not digitally signed"** when starting the PowerShell script, the Windows PowerShell execution policy is preventing the script from running. This happens before the discovery tool starts, so the tool cannot change the policy itself.
+
+1. Confirm that the script was obtained from the Pax8 Professional Services GitHub site.
+2. In File Explorer, right-click the downloaded `.ps1` file and select **Properties**. If an **Unblock** checkbox appears on the **General** tab, select it, click **Apply**, and try running the script again.
+3. If the script is still blocked, open Windows PowerShell with the required permissions, navigate to the folder containing the script, and check the effective execution policy:
+
+   ```powershell
+   Get-ExecutionPolicy -List
+   ```
+
+4. If your organization's policy permits it, start a separate PowerShell process with a process-scoped bypass and run the downloaded script:
+
+   ```powershell
+   powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Pax8-FileShareDiscovery.ps1"
+   ```
+
+   Run this command from the folder containing the script. The bypass applies only to the new PowerShell process and does not permanently change the execution policy.
+
+**Important:** Only use the bypass after confirming the script's source and following your organization's security requirements. A Group Policy-enforced execution policy may override this option. If the script remains blocked, contact your IT administrator or Pax8 Professional Services engineer rather than changing organization-managed settings.
+
+For more information, see [Microsoft Learn: About Execution Policies](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies).
+
 ### Access Denied or Missing Files
 
 If files or folders are missing from the discovery results:
