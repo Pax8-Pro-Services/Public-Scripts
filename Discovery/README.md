@@ -1,4 +1,4 @@
-![Image](https://raw.githubusercontent.com/Pax8-Pro-Services/Public-Docs/master/Main%400.5x.png)
+![Image](https://www.pax8nebula.com/asset/37058921-0f4b-42f2-bf9d-d7ec92d4b2ea/web-version/Web.png)
 # Pax8 Professional Services File Share Discovery Tool
 
 ## Overview
